@@ -1,0 +1,42 @@
+export const MOCK_CUSTOMERS = [
+  {
+    id: '1',
+    name: 'John Doe',
+    address: '123 Palm Springs Dr',
+    lastService: '2023-10-25',
+    status: 'Pending',
+    image: 'https://randomuser.me/api/portraits/men/1.jpg',
+  },
+  {
+    id: '2',
+    name: 'Jane Smith',
+    address: '456 Ocean View Blvd',
+    lastService: '2023-10-24',
+    status: 'Completed',
+    image: 'https://randomuser.me/api/portraits/women/2.jpg',
+  },
+  {
+    id: '3',
+    name: 'Robert Johnson',
+    address: '789 Sunset Strip',
+    lastService: '2023-10-20',
+    status: 'Pending',
+    image: 'https://randomuser.me/api/portraits/men/3.jpg',
+  },
+  {
+    id: '4',
+    name: 'Emily Davis',
+    address: '321 Coral Reef Way',
+    lastService: '2023-10-26',
+    status: 'Pending',
+    image: 'https://randomuser.me/api/portraits/women/4.jpg',
+  },
+  {
+    id: '5',
+    name: 'Michael Wilson',
+    address: '654 Lagoon Ln',
+    lastService: '2023-10-23',
+    status: 'Completed',
+    image: 'https://randomuser.me/api/portraits/men/5.jpg',
+  },
+];
